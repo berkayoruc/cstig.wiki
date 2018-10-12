@@ -1,1 +1,1 @@
-![](https://hizliresim.com/GDVdvy)Welcome to the cstig wiki!
+[![image](https://i.hizliresim.com/GDVdvy.png)](https://hizliresim.com/GDVdvy)
